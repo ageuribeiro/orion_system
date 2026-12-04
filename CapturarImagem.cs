@@ -1,6 +1,5 @@
 ﻿using AForge.Video;
 using AForge.Video.DirectShow;
-
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
